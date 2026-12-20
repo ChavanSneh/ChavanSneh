@@ -141,11 +141,13 @@ AI is teaching me how things can think and talk.
 
 ## 📫 Connect With Me
 
+Markdown
 GitHub: ChavanSneh
 Project Name: KalaVerseStudios
 Location: Pune, India
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)].(https://linkedin.com/in/sneh-chavan
-[![GitHub](https://img.shields.io/badge/GitHub-ChavanSneh-black?logo=github&logoColor=white)](https://github.com/ChavanSneh)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/sneh-chavan)
+[![GitHub](https://img.shields.io/badge/GitHub-ChavanSneh-black?logo=github&logoColor=white)](https://github
 
 ## ✨ One Line For Me
 
