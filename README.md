@@ -84,6 +84,11 @@ Linux
 Windows with WSL
 Render
 
+Markdown
+## 🤝 Built With Help
+
+I build my projects with Meta AI as my learning partner.
+I write code, test it, break it, and fix it step by step.
 ## 📚 Currently Learning
 
 ### MCA Subjects
