@@ -36,7 +36,7 @@ Made with Kivy and Buildozer.
 ### 🪶 Chitragupta Bot
 
 Discord bot and website.
-Keeper of Deeds under KalaVerseStudios.
+Keeper of Deeds, made under my project name KalaVerseStudios.
 Posts Sunday Story in Discord.
 Only one post on Sunday, no repeat.
 Website has golden rings, sparks, and floating feather.
@@ -142,7 +142,7 @@ AI is teaching me how things can think and talk.
 ## 📫 Connect With Me
 
 GitHub: ChavanSneh
-Studio: KalaVerseStudios
+Project Name: KalaVerseStudios
 Location: Pune, India
 
 ## ✨ One Line For Me
