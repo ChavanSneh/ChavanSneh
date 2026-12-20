@@ -144,6 +144,7 @@ AI is teaching me how things can think and talk.
 GitHub: ChavanSneh
 Project Name: KalaVerseStudios
 Location: Pune, India
+LinkedIn: https://linkedin.com/in/sneh-chavan
 
 ## ✨ One Line For Me
 
